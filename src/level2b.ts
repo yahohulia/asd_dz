@@ -1,9 +1,9 @@
-import { ask, askNumber } from "./input";
+import { askNumber } from "./input";
 
 type State = [number, number, number];
 
 function f3_default(x: number, z1: number, z2: number, z3: number): number {
-  return -z3 + z2 + z1; // y''' = -y'' + y' + y
+  return -z3 + z2 + z1;
 }
 
 function rk3Step(
